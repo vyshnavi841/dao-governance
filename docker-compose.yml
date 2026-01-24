@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  dao:
+    build: .
+    container_name: dao-governance
+    volumes:
+      - .:/app
+    command: sh -c "npx hardhat test"
